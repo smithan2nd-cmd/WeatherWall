@@ -16,7 +16,7 @@ jobs:
         with:
           gradle-version: 8.9
       - name: Unzip project
-        run: unzip -q WeatherWall.zip
+        run: unzip -q ./*.zip
       - name: Build debug APK
         run: cd WeatherWall && gradle assembleDebug --no-daemon
       - uses: actions/upload-artifact@v4
